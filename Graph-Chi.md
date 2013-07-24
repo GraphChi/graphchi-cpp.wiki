@@ -1,3 +1,3 @@
 # GraphChi
 
-See IntroductionToGraphChi
+See [[Introduction-To-Graph-Chi]]
