@@ -1,7 +1,4 @@
-# Edge list format
-
-# Edge List - dataformat
-
+ 
 Edge list is a text file with each edge on its own line:
 
       src1 dst1 value1
