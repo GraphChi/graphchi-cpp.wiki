@@ -62,8 +62,8 @@ Diagram below shows the GraphChi operation flow.
 
 ## Evolving Graphs and Streaming Graph Updates
 
-See separate page for [[EvolvingAndStreamingGraphs]].
+See separate page for [[Evolving-And-Streaming-Graphs]].
 
 ## Compressed shards
 
-Since version 0.2, GraphChi now stores the shards in 4-megabyte compressed blocks. This enables also DynamicEdgeData support. See more from GraphChiVersion0p2Release.
+Since version 0.2, GraphChi now stores the shards in 4-megabyte compressed blocks. This enables also DynamicEdgeData support. See more from [[Graph-Chi-Version0p-2Release]].
