@@ -66,4 +66,4 @@ See separate page for [[Evolving-And-Streaming-Graphs]].
 
 ## Compressed shards
 
-Since version 0.2, GraphChi now stores the shards in 4-megabyte compressed blocks. This enables also DynamicEdgeData support. See more from [[Graph-Chi-Version0p2-Release]].
+Since version 0.2, GraphChi now stores the shards in 4-megabyte compressed blocks. This enables also DynamicEdgeData support. See more from [[GraphChi-Version0p2-Release]].
