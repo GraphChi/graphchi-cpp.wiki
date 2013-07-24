@@ -22,11 +22,11 @@ So far, !GraphChi has restricted the values stored in *edges* to be of fixed siz
 
 The current implementation has some limitations, so let us know (on the email list: http://groups.google.com/group/graphchi-discuss) if these constraints prevent you from implementing your applications. 
 
-To learn about this feature, please consult this tutorial: DynamicEdgeData.
+To learn about this feature, please consult this tutorial: [[Dynamic-Edge-Data]].
 
 ## Dynamic vertex values
 
-(Updated Jan 22, 2013): DynamicVertexData explains how to use dynamic vectors for the vertex values.
+(Updated Jan 22, 2013): [[Dynamic-Vertex-Data]] explains how to use dynamic vectors for the vertex values.
 
 
 ## How to obtain the new version
