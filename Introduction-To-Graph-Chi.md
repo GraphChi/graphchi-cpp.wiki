@@ -62,7 +62,7 @@ Diagram below shows the GraphChi operation flow.
 
 ## Evolving Graphs and Streaming Graph Updates
 
-See separate page for EvolvingAndStreamingGraphs.
+See separate page for [[EvolvingAndStreamingGraphs]].
 
 ## Compressed shards
 
