@@ -15,7 +15,7 @@ To run your program,
 
 Before writing your own program, it is good idea to study the ExampleApps. 
 
-Read on to understand the execution semantics provided by !GraphChi.
+Read on to understand the execution semantics provided by GraphChi.
 
 ## Vertex and Edge Data
 
