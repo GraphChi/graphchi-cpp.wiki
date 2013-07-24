@@ -12,7 +12,7 @@ This section describes the Parallel Sliding Windows (PSW) method (Algorithm 2). 
 
 ## Loading the Graph
 
-Under the PSW method, the vertices  V  of graph  G = (V, E)  are split into  P  disjoint **intervals**. For each interval, we associate a **shard**, which stores all the edges that have *destination* in the interval. Edges are stored in the order of their *source* http://www.cs.cmu.edu/~akyrola/graphchiwiki/intervalsandshards.png . Intervals are chosen to balance the number of edges in each shard; the number of intervals,  P , is chosen so that any one shard can be loaded completely into memory. Similar data layout for sparse graphs was used previously, for example, to implement I/O efficient Pagerank and SpMV .
+Under the PSW method, the vertices  V  of graph  G = (V, E)  are split into  P  disjoint **intervals**. For each interval, we associate a **shard**, which stores all the edges that have *destination* in the interval. Edges are stored in the order of their *source* ![](http://www.cs.cmu.edu/~akyrola/graphchiwiki/intervalsandshards.png) . Intervals are chosen to balance the number of edges in each shard; the number of intervals,  P , is chosen so that any one shard can be loaded completely into memory. Similar data layout for sparse graphs was used previously, for example, to implement I/O efficient Pagerank and SpMV .
 
 ![](http://www.cs.cmu.edu/~akyrola/graphchiwiki/algorithm1.png)
 ![](http://www.cs.cmu.edu/~akyrola/graphchiwiki/algorithm2.png)
@@ -20,7 +20,7 @@ Under the PSW method, the vertices  V  of graph  G = (V, E)  are split into  P  
 
 PSW does graph computation in **execution intervals**, by processing vertices one interval a time. To create subgraph of the vertices in interval  p , edges (with their associated values) must be loaded from disk. First, **Shard(p)**, which contains the *in-edges* for the vertices in interval(p), is loaded fully into memory. We call thus shard(p) the **memory-shard**. Second, because the edges are ordered by their source, the *out-edges* for the vertices are stored in consecutive chunks in the other shards, requiring additional  P-1  block reads. Importantly, edges for interval(p+1) are stored immediately after the edges for interval(p). Intuitively, when PSW moves from an iteration to the next, it *slides* a **window** over each shard. We call the other shards the **sliding shards**. Note, that if the degree distribution of a graph is not uniform, the window length is variable. In total, PSW requires only  P  sequential disk reads to process each interval. A high-level illustration of the process is given in Figure , and the pseudo-code of the subgraph loading is provided in Algorithm 3.
 
-http://www.cs.cmu.edu/~akyrola/graphchiwiki/windows.png
+![](http://www.cs.cmu.edu/~akyrola/graphchiwiki/windows.png)
 
 ## Parallel Updates
 
@@ -39,7 +39,7 @@ to disk.
 
 We now describe a simple example, consisting of two execution intervals,  based on Figure below. In this example, we have a graph of six vertices, which have been divided into three equal intervals: 1-2, 3-4, and 5-6. 
 
-http://www.cs.cmu.edu/~akyrola/graphchiwiki/toy.png
+![](http://www.cs.cmu.edu/~akyrola/graphchiwiki/toy.png)
 
 
 Figure a shows the initial
@@ -58,7 +58,7 @@ and Figure b shows the loaded blocks in shaded color.  Now shard 2 is the memory
 
 Diagram below shows the GraphChi operation flow.
 
-http://www.cs.cmu.edu/~akyrola/graphchiwiki/intervalops.png
+![](http://www.cs.cmu.edu/~akyrola/graphchiwiki/intervalops.png)
 
 ## Evolving Graphs and Streaming Graph Updates
 
