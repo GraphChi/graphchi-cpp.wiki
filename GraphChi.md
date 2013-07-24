@@ -1,2 +1,1 @@
-
-See [[Introduction-To-Graph-Chi]]
+See [[Introduction-To-GraphChi]]
