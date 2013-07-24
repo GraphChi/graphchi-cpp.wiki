@@ -17,7 +17,7 @@ Great collection of graphs is available at ( http://law.di.unimi.it/datasets.php
 
 ## Preprocessing of graphs
 
-All example programs automatically convert the input graph to !GraphChi's internal **shards** (see IntroductionToGraphChi). That is, you just need to compile and run the application. This conversion needs to be done only once for each application, and the system will detect whether preprocessing is needed. Also, if the value type stored in edges is of same size, different applications can use same shards.
+All example programs automatically convert the input graph to GraphChi's internal **shards** (see [[Introduction-To-GraphChi]]). That is, you just need to compile and run the application. This conversion needs to be done only once for each application, and the system will detect whether preprocessing is needed. Also, if the value type stored in edges is of same size, different applications can use same shards.
 
 
 
@@ -34,7 +34,7 @@ What you will learn:
 - How to "communicate" via edges
 - Flavor of asynchronous computation
 
-**Source**: [example_apps/pagerank.cpp](https://code.google.com/p/graphchi/source/browse/example_apps/pagerank.cpp)
+**Source**: [example_apps/pagerank.cpp](https://github.com/GraphChi/graphchi-cpp/blob/master/example_apps/pagerank.cpp)
 
 To build and run:
        make example_apps/pagerank
@@ -67,7 +67,7 @@ What you will learn:
 - Understanding asynchronous computation
 - Selective (dynamic) scheduling
 
-**Source**: [example_apps/connectedcomponents.cpp](https://code.google.com/p/graphchi/source/browse/example_apps/connectedcomponents.cpp)
+**Source**: [example_apps/connectedcomponents.cpp](https://github.com/GraphChi/graphchi-cpp/blob/master/example_apps/connectedcomponents.cpp)
 
 To build and run:
        make example_apps/connectedcomponents
@@ -88,7 +88,7 @@ As an interesting analysis, you can plot a histogram of the sizes of the connect
 What you will learn:
 - How to exchange information via edges in both directions
   
-**Source**: [example_apps/communitydetection.cpp](https://code.google.com/p/graphchi/source/browse/example_apps/communitydetection.cpp)
+**Source**: [example_apps/communitydetection.cpp](https://github.com/GraphChi/graphchi-cpp/blob/master/example_apps/communitydetection.cpp)
 
 To build and run:
        make example_apps/communitydetection
@@ -116,7 +116,7 @@ You need the Eigen matrix library for compiling the matrix factorization program
 
 ### Edge-version
 
-**Source**: [example_apps/als_edgefactors.cpp](http://code.google.com/p/graphchi/source/browse/example_apps/matrix_factorization/als_edgefactors.cpp)
+**Source**: [example_apps/als_edgefactors.cpp](https://github.com/GraphChi/graphchi-cpp/blob/master/example_apps/matrix_factorization/als_edgefactors.cpp)
 
 To build and run:
        make example_apps/matrix_factorization/als_edgefactors
@@ -124,7 +124,7 @@ To build and run:
 
 ### Vertices in-memory version
 
-**Source**: [example_apps/als_vertices_inmem.cpp](http://code.google.com/p/graphchi/source/browse/example_apps/matrix_factorization/als_vertices_inmem.cpp)
+**Source**: [example_apps/als_vertices_inmem.cpp](https://github.com/GraphChi/graphchi-cpp/blob/master/example_apps/matrix_factorization/als_vertices_inmem.cpp)
 
        make example_apps/matrix_factorization/als_vertices_inmem
        bin/example_apps/matrix_factorization/als_vertices_inmem file MATRIX-NAME
@@ -149,11 +149,11 @@ What you will learn:
 - A special design pattern, which requires working outside the basic abstraction
 - Writing a special preprocessor that orders the vertices by their degree
 
-**Source**: http://code.google.com/p/graphchi/source/browse/example_apps/trianglecounting.cpp
+**Source**: https://github.com/GraphChi/graphchi-cpp/blob/master/example_apps/trianglecounting.cpp
 
 
 ## Streaming Graph + Pagerank
 
 This application starts with a base-graph, and streams additional edges to the graph from a streaming graph file (which must be in the EdgeListFormat), while simultaneously computing pagerank.  The source code contains also example on how to use a HTTP-based admin dashboard for !GraphChi applications. More information is added later, and be warned that the code in the example application is not finished and contains a lot of demonstration code.
 
-**Source:** http://code.google.com/p/graphchi/source/browse/example_apps/streaming_pagerank.cpp
+**Source:** https://github.com/GraphChi/graphchi-cpp/blob/master/example_apps/streaming_pagerank.cpp
