@@ -58,7 +58,7 @@ You can also analyze the vertex-data programatically, in memory efficient manner
 
 ### Remark
 
-While this Pagerank example is simple, it is not the fastest way to compute Pagerank with GraphChi. Particularly, it unnecessary loads the values for out-edges, while the value is never read, it is just written. There is another version of Pagerank available, [| example_apps/pagerank_functional.cpp](https://code.google.com/p/graphchi/source/browse/example_apps/pagerank_functional.cpp), which uses an experimental alternative "functional" API, which is roughly 50% more efficient for Pagerank. 
+While this Pagerank example is simple, it is not the fastest way to compute Pagerank with GraphChi. Particularly, it unnecessary loads the values for out-edges, while the value is never read, it is just written. There is another version of Pagerank available, [| example_apps/pagerank_functional.cpp](https://github.com/GraphChi/graphchi-cpp/blob/master/example_apps/pagerank_functional.cpp, which uses an experimental alternative "functional" API, which is roughly 50% more efficient for Pagerank. 
 
 ## Connected Components (Easy)
 
