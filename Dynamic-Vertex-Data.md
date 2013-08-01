@@ -1,5 +1,4 @@
-# Dynamic vertex data
-
+ 
 # Introduction
 
 Now you can also use dynamic **chivectors** as your vertex-data type. 
