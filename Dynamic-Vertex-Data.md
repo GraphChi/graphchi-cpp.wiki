@@ -2,7 +2,7 @@
 # Introduction
 
 Now you can also use dynamic **chivectors** as your vertex-data type. 
-The basic usage is similar to DynamicEdgeData, so please read that tutorial
+The basic usage is similar to [Dynamic-Edge-Data], so please read that tutorial
 first.
 
 
