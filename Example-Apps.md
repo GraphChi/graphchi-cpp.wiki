@@ -2,7 +2,7 @@
 
 # Example Applications: Introduction
 
-Best way to get familiar with !GraphChi is to run and study the example applications. You should start with the simple applications, Pagerank and Connected Components prior to looking at matrix factorization or triangle counting.
+Best way to get familiar with GraphChi is to run and study the example applications. You should start with the simple applications, Pagerank and Connected Components prior to looking at matrix factorization or triangle counting.
 
 ## Input data
 
@@ -13,6 +13,8 @@ A good set of graphs of different size are available below:
 - http://snap.stanford.edu/data/
  
 Great collection of graphs is available at ( http://law.di.unimi.it/datasets.php ), but notice that they are in the compressed format of WebGraph Framework ( http://webgraph.dsi.unimi.it/ ). 
+
+Large [Twitter Graph](http://an.kaist.ac.kr/~haewoon/release/twitter_social_graph/)
 
 ## Preprocessing of graphs
 
