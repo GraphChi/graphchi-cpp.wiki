@@ -14,7 +14,7 @@ A good set of graphs of different size are available below:
  
 Great collection of graphs is available at ( http://law.di.unimi.it/datasets.php ), but notice that they are in the compressed format of WebGraph Framework ( http://webgraph.dsi.unimi.it/ ). 
 
-Large [Twitter Graph](http://an.kaist.ac.kr/~haewoon/release/twitter_social_graph/)
+Large [Twitter Graph](http://an.kaist.ac.kr/traces/WWW2010.html).
 
 ## Preprocessing of graphs
 
