@@ -2,18 +2,17 @@
 
 # Example Applications: Introduction
 
-Best way to get familiar with !GraphChi is to run and study the example applications. You should start with the simple applications, Pagerank and Connected Componenents prior to looking at matrix factorization or triangle counting.
+Best way to get familiar with !GraphChi is to run and study the example applications. You should start with the simple applications, Pagerank and Connected Components prior to looking at matrix factorization or triangle counting.
 
 ## Input data
 
-To run the examples, you need an input graph (network). Currently !GraphChi can read graphs in the standard EdgeListFormat or AdjacencyListFormat, but it is fairly easy to write your own parsers. Remember that !GraphChi can run even very big graphs on a normal PC or laptop!
+To run the examples, you need an input graph (network). Currently !GraphChi can read graphs in the standard [Edge-List-Format] or [Adjacency-List-Format], but it is fairly easy to write your own parsers. Remember that GraphChi can run even very big graphs on a normal PC or laptop!
 
 A good set of graphs of different size are available below:
 
 - http://snap.stanford.edu/data/
  
-Great collection of graphs is available at ( http://law.di.unimi.it/datasets.php ), but notice that they are in the compressed format of !WebGraph Framework ( http://webgraph.dsi.unimi.it/ ). A simple, not too efficient, tool for converting these graphs to AdjacencyListFormat is available here: (TODO).  **Contribution request:** proper support for the WebGraph Framework's data.
-
+Great collection of graphs is available at ( http://law.di.unimi.it/datasets.php ), but notice that they are in the compressed format of WebGraph Framework ( http://webgraph.dsi.unimi.it/ ). 
 
 ## Preprocessing of graphs
 
