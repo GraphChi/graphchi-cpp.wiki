@@ -1,7 +1,6 @@
 # Introduction to the example applications.
 
-# Example Applications: Introduction
-
+ 
 Best way to get familiar with GraphChi is to run and study the example applications. You should start with the simple applications, Pagerank and Connected Components prior to looking at matrix factorization or triangle counting.
 
 ## Input data
