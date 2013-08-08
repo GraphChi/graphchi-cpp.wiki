@@ -1,4 +1,3 @@
-
 **Graph contraction** is a technique for implementing recursive graph algorithms, where on each iteration the algorithm is repeated on a smaller graph contracted from the previous step. Probably the most well-known algorithm based on graph contraction is [Boruvska's algorithm for computing the Minimum Spanning Forest](http://en.wikipedia.org/wiki/Borůvka's_algorithm). Efficient implementation, with a slight modification to the Boruvska's algorithm has now been implemented in GraphChi as well: [GraphChi's minimum spanning forest](https://github.com/GraphChi/graphchi-cpp/blob/master/example_apps/minimumspanningforest.cpp).
 
 ## Graph Contraction in GraphChi
@@ -15,6 +14,29 @@ To output a new graph, one must initialize a graph-output object as follows:
 
 (Note, engine can have many output-objects. The minimum spanning forest application uses two outputs: one to output the MSF and one to produce contracted graph for next step).
 
+Now, during the computation in the update function, one can emit new edges to the graph as follows:
+
+```c++
+ graphchi_engine<VertexDataType, EdgeDataType> * gengine;
+ ...
+ void update(graphchi_vertex<VertexDataType, EdgeDataType> &vertex, graphchi_context &gcontext) {
+  .....
+   gengine->output(CONTRACTED_GRAPH_OUTPUT)->output_edgeval(a, b,edata);
+ }
+```
+
+Above, `gengine` is a global variable holding the graphchi engine object (admittedly, not very elegant).
+
+Now, after the GraphChi computation which produces the new graph has finished, you need to finish by _sharding_ the new graph:
+
+```c++
+   nshards = (int)shardedout.finish_sharding();
+```
+
+
+## Contraction in Minimum Spanning Forest
+
+Our implem
 
 
 
