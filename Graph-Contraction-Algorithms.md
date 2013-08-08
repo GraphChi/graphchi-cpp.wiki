@@ -33,10 +33,17 @@ Now, after the GraphChi computation which produces the new graph has finished, y
    nshards = (int)shardedout.finish_sharding();
 ```
 
+We encourage studying the MSF code carefully to see how it works.
 
 ## Contraction in Minimum Spanning Forest
 
-Our implem
+Our implementation of Boruvska's algorithm is based on label propagation (similar to our implementation of connected components):  each vertex starts with label equaling its own ID. When updated, each vertex chooses the minimum label of its neighbors and its own ID, and writes this ID to its incident edges (so its neighbors can observe its label). In the MSF, minimum label is chosen only among neighbors that are connected via _minimum edges_. Now in the contraction phase, all vertices that have same label are contracted into a new vertex with that label, and edges with span vertices with different labels are retained.
+
+We run the label propagation only for two iterations, which means that - unlike in the Boruvksa's algorithm - we do not contract maximal components. This does not affect correctness if care is taken when removing minimum edges from the graph, but improves practical performance very significantly. 
+
+We are working on a paper which describes the algorithm in more detail.
+
+
 
 
 
