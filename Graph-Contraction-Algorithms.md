@@ -43,7 +43,9 @@ We run the label propagation only for two iterations, which means that - unlike 
 
 We are working on a paper which describes the algorithm in more detail.
 
+### Star contraction
 
+Our implementation of MSF also has alternative contraction algorithm based on [star contraction](http://www.cs.cmu.edu/afs/cs/academic/class/15210-f11/www/lectures/15/lecture15.pdf), an efficient technique borrowed from the parallel algorithms research. Star contraction is guaranteed to contract 25% edges in expectation. We are working on analyzing our label propagation algorithm, but in practice we see contraction of way over 50% in many cases. 
 
 
 
