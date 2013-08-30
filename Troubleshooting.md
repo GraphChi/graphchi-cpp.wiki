@@ -4,10 +4,34 @@
 
 **Background**:  Most operating systems have an user-defined  limit for the number of open files at any point. On Mac OS X, this is only 256 by default. If you are running a GraphChi program with plenty of *shards*, you may end up having more than the allowed number of files open.
 
-**Solution**:  On Linux and Mac OS X, you can use "ulimit -n X" command. For example:
-   ulimit -n 4096
+**Solution**:  On Mac OS X, you can use "ulimit -n X" command. For example:
 
-Run "ulimit -n" to display the current limit.
+```
+   ulimit -n 4096
+```
+   Run "ulimit -n" to display the current limit.
+
+***On Linux***: Edit /etc/security/limits.conf as root to include following.
+```
+\# emacs /etc/security/limits.conf
+```
+
+```
+<username> soft nofile <no of files>
+<username> hard nofile <no of files>
+```
+
+For example:
+```
+dinesh soft nofile 10240
+dinesh hard nofile 10240
+```
+
+then logout from current session and log back in to check the maximum open file limits.
+```
+$ ulimit -Hn
+$ ulimit -Sn
+```
 
 In practice, you can set the limit very high - there is no performance penalty
 
