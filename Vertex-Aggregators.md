@@ -15,4 +15,5 @@ template <typename VertexDataType>
 
 foreach_vertices(filename, 0, engine.num_vertices(), MyCallback<VertexDataType>());
 ```
- 
+
+You can use the callback for all kind of aggregation methods such as computing sum of vertex values (see ``sum_vertices()``).
