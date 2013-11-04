@@ -1,5 +1,18 @@
 # Vertex aggregators help analyzing the vertex data.
 
 
-See source code: [api/vertex_aggregator.hpp](https://code.google.com/p/graphchi/source/browse/src/api/vertex_aggregator.hpp)
-TODO: write a guide.
+Here is simple example how to output value of each vertex:
+
+```c++
+template <typename VertexDataType>
+    class MyCallback {
+    public:
+        void callback(vid_t vertex_id, VertexDataType &value) {
+            std::cout << vertex_id << ", " << value << std::endl;
+        }
+    };
+    
+
+foreach_vertices(filename, 0, engine.num_vertices(), MyCallback<VertexDataType>());
+```
+ 
