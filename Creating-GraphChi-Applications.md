@@ -45,7 +45,7 @@ GraphChi runs updates in parallel. We next discuss how dependencies are handled.
 
 If two vertices, with id A and B, share an edge, we say that A and B depend on each other. GraphChi dependencies under parallel execution are governed by the following rule:
 
-- If vertices A and B share and edge, and A < B, A is always executed before B.
+- If vertices A and B share an edge, and A < B, A is always executed before B.
 - Otherwise, if A and B do not share an edge, the update order is not defined.
 
 That is, !GraphChi provides a deterministic execution order guarantee. See the (upcoming) paper for more discussion.
