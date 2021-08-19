@@ -12,7 +12,11 @@ This section describes the Parallel Sliding Windows (PSW) method (Algorithm 2). 
 
 ## Loading the Graph
 
-Under the PSW method, the vertices  V  of graph  G = (V, E)  are split into  P  disjoint **intervals**. For each interval, we associate a **shard**, which stores all the edges that have *destination* in the interval. Edges are stored in the order of their *source* ![](http://www.cs.cmu.edu/~akyrola/graphchiwiki/intervalsandshards.png) . Intervals are chosen to balance the number of edges in each shard; the number of intervals,  P , is chosen so that any one shard can be loaded completely into memory. Similar data layout for sparse graphs was used previously, for example, to implement I/O efficient Pagerank and SpMV .
+Under the PSW method, the vertices  V  of graph  G = (V, E)  are split into  P  disjoint **intervals**. For each interval, we associate a **shard**, which stores all the edges that have *destination* in the interval. Edges are stored in the order of their *source*.
+
+![](http://www.cs.cmu.edu/~akyrola/graphchiwiki/intervalsandshards.png)
+
+Intervals are chosen to balance the number of edges in each shard; the number of intervals,  P , is chosen so that any one shard can be loaded completely into memory. Similar data layout for sparse graphs was used previously, for example, to implement I/O efficient Pagerank and SpMV .
 
 ![](http://www.cs.cmu.edu/~akyrola/graphchiwiki/algorithm1.png)
 ![](http://www.cs.cmu.edu/~akyrola/graphchiwiki/algorithm2.png)
